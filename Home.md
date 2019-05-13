@@ -1,2 +1,3 @@
-Mouse Spotlight is putting a spotlight on your mouse cursor.
-Everybody could see where the cursor is clearly.
+**Mouse Spotlight** shines a spotlights on your mouse cursor. 
+Everyone in the audience could see it more clearly.
+
