@@ -10,3 +10,6 @@ After launching the app, a spotlight should be tracking your cursor
 move your cursor a bit you will see.
 
 ![](https://github.com/hereafter/mouse-spotlight/blob/master/docs/snapshots/spotlight.gif)
+
+
+## Adjust Spotlight Color
