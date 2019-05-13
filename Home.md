@@ -38,3 +38,19 @@ Opacity determines how translucent the color is. Under "Appearance" a slider ena
 
 ![](https://github.com/hereafter/mouse-spotlight/blob/master/docs/snapshots/opacity.gif)
 
+## Visibility
+
+By default, when the application is running, the spotlight is always tracking the cursor. 
+It can be turned off, under settings, "Visiblity > Always visible" use the toggle to change this behavior.
+
+When always visible is turned off. You may choose how to activate the spotlight again to make the cursor more visible.
+
+1. Hold "CTRL" key to shine the spotlight.
+2. Wiggle mouse back and forth quickly.
+
+![](https://github.com/hereafter/mouse-spotlight/blob/master/docs/snapshots/wiggle.gif)
+
+These two triggers are controlled under two toggle switches under Visiblity settings.
+
+Or you may want to use global hotkey **"WIN+SHIFT+Z"** to toggle always visible option.
+
