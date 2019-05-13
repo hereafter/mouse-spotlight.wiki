@@ -21,3 +21,15 @@ More color picking options will be presented,
 ![](https://github.com/hereafter/mouse-spotlight/blob/master/docs/snapshots/color.gif)
 
 Use to tools to choose a different color, notice the selected color reflects the spotlight immediately.
+
+## Change Spotlight Size
+
+120px is used by default. Under "Appearance" use the size slider to adjust the spotlight size.
+You may slide between 80px-200px.
+
+![](https://github.com/hereafter/mouse-spotlight/blob/master/docs/snapshots/size.gif)
+
+The spotlight size is applied as soon as you move the slider.
+
+
+
