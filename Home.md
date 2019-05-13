@@ -32,4 +32,9 @@ You may slide between 80px-200px.
 The spotlight size is applied as soon as you move the slider.
 
 
+## Customize Spotlight Opacity
+
+Opacity determines how translucent the color is. Under "Appearance" a slider enables you to move the opacity between 10% to 90%, the bigger the number, the less translucent it appears.
+
+![](https://github.com/hereafter/mouse-spotlight/blob/master/docs/snapshots/opacity.gif)
 
