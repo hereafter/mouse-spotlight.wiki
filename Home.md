@@ -54,3 +54,14 @@ These two triggers are controlled under two toggle switches under Visiblity sett
 
 Or you may want to use global hotkey **"WIN+SHIFT+Z"** to toggle always visible option.
 
+
+## Auto Startup
+
+When you login, the application is started automatically. It needs to sit in the background in-case you summon it.
+The resources it takes is low.
+
+However if you don't like it, and would prefer launch the app manually, please follow the demo below to change the behavior
+
+![](https://github.com/hereafter/mouse-spotlight/blob/master/docs/snapshots/startup.gif)
+
+I wish it helps you a lit bit.
