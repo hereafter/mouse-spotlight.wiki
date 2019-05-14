@@ -3,6 +3,7 @@ Everyone in the audience could see it more clearly.
 
 Support me on [Patreon](https://www.patreon.com/hereafter) 
 
+<a href="https://www.patreon.com/bePatron?u=7834868" data-patreon-widget-type="become-patron-button">Become a Patron!</a><script async src="https://c6.patreon.com/becomePatronButton.bundle.js"></script>
 
 # How to Use
 
