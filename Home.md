@@ -1,9 +1,7 @@
 **Mouse Spotlight** shines a spotlight on your mouse cursor. 
 Everyone in the audience could see it more clearly.
 
-Support me on [Patreon](https://www.patreon.com/hereafter) 
-
-<a href="https://www.patreon.com/bePatron?u=7834868" data-patreon-widget-type="become-patron-button">Become a Patron!</a>
+Support me on [Patreon](https://www.patreon.com/bePatron?u=7834868) 
 
 # How to Use
 
