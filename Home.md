@@ -1,7 +1,6 @@
 **Mouse Spotlight** shines a spotlight on your mouse cursor. 
 Everyone in the audience could see it more clearly.
 
-Support me on [Patreon](https://www.patreon.com/bePatron?u=7834868) 
 
 # How to Use
 
